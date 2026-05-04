@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#0D0D1A</color>
+    <color name="surface">#1A1A2E</color>
+    <color name="primary">#E94560</color>
+    <color name="primary_dark">#C73652</color>
+    <color name="accent_gold">#F5A623</color>
+    <color name="accent_blue">#4FC3F7</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="hp_red">#FF5252</color>
+    <color name="xp_green">#69F0AE</color>
+    <color name="card_bg">#16213E</color>
+</resources>
